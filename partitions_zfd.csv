@@ -1,0 +1,10 @@
+# ESP-IDF Partition Table
+# Name,           Type,            SubType,  Offset,  Size,     Flags
+#bootloader,       bootloader,      primary,  N/A,     N/A,
+#partition_table,  partition_table, primary,  N/A,     N/A,
+nvs,            data,               nvs,      ,  0x4000
+#otadata,        data,               ota,      ,  0x2000
+phy_init,         data,             phy,      ,        0x1000,
+factory,          app,             factory,  ,        2M,
+prg_part,         data,            nvs,      ,        0x40000,
+dev_set,         data,            nvs,      ,        0x10000,
